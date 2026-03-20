@@ -1,3 +1,3 @@
 * [[Техническое задание]]
 * [[Git Flow]]
-* [[PERT-диаграмма]]
+* [PERT-диаграмма](https://github.com/ElRitas/sobranie/blob/main/docs/pert/PERT.pdf)
